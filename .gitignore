@@ -1,0 +1,10 @@
+# Node
+node_modules/
+.env
+dist/
+coverage/
+.DS_Store
+*.log
+.pnpm-store/
+.turbo/
+.vercel/
